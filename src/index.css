@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-gray-900 via-orange-900 to-black text-white min-h-screen;
+    background-image: 
+      radial-gradient(circle at 20% 50%, rgba(255, 140, 0, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(139, 0, 139, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 40% 20%, rgba(0, 0, 0, 0.2) 0%, transparent 50%);
+  }
+}
+
+@layer components {
+  .game-card {
+    @apply bg-gradient-to-br from-orange-600/20 to-purple-900/20 backdrop-blur-sm border border-orange-500/30 rounded-xl p-4 sm:p-6 hover:bg-gradient-to-br hover:from-orange-600/30 hover:to-purple-900/30 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25;
+  }
+  
+  .game-button {
+    @apply bg-gradient-to-r from-orange-600 to-orange-500 hover:from-orange-500 hover:to-orange-400 text-white font-bold py-2 px-4 sm:py-3 sm:px-6 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-orange-500/50 text-sm sm:text-base;
+  }
+  
+  .game-button-secondary {
+    @apply bg-gradient-to-r from-purple-800 to-purple-700 hover:from-purple-700 hover:to-purple-600 text-white font-bold py-2 px-4 sm:py-3 sm:px-6 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-500/50 text-sm sm:text-base;
+  }
+  
+  .score-display {
+    @apply bg-gradient-to-br from-orange-600/20 to-purple-900/20 backdrop-blur-sm border border-orange-500/30 rounded-lg p-2 sm:p-4 text-center;
+  }
+  
+  .responsive-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6;
+  }
+  
+  .responsive-text {
+    @apply text-lg sm:text-xl lg:text-2xl xl:text-3xl;
+  }
+  
+  .responsive-container {
+    @apply container mx-auto px-2 sm:px-4 lg:px-6 xl:px-8;
+  }
+
+  .portfolio-card {
+    @apply bg-gradient-to-br from-orange-600/10 to-purple-900/10 backdrop-blur-sm border border-orange-500/20 rounded-xl p-6 hover:bg-gradient-to-br hover:from-orange-600/20 hover:to-purple-900/20 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25;
+  }
+
+  .portfolio-button {
+    @apply bg-gradient-to-r from-orange-600 to-orange-500 hover:from-orange-500 hover:to-orange-400 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-orange-500/50;
+  }
+
+  .portfolio-button-secondary {
+    @apply bg-gradient-to-r from-purple-800 to-purple-700 hover:from-purple-700 hover:to-purple-600 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-500/50;
+  }
+
+  .hero-gradient {
+    @apply bg-gradient-to-br from-orange-700 via-orange-600 to-purple-900;
+    background-image: 
+      radial-gradient(circle at 30% 50%, rgba(255, 140, 0, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 70% 50%, rgba(128, 0, 128, 0.3) 0%, transparent 50%);
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-orange-400 to-purple-400 bg-clip-text text-transparent;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-slideDown {
+    animation: slideDown 0.5s ease-out;
+  }
+}
